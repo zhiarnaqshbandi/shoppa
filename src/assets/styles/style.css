@@ -45,6 +45,7 @@ html {
   background-color: rgb(255, 231, 205);
   padding-inline: 1rem;
   overflow: hidden;
+  user-select: none;
 }
 
 .hero__link {
