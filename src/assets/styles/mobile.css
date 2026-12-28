@@ -5,13 +5,14 @@
   .hero {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-evenly;
     height: 100dvh;
     position: relative;
     z-index: 0;
   }
   .hero__link {
     margin-inline: auto;
+    height: max-content;
     font-size: clamp(1rem, 2rem + 4vw, 4rem);
     color: var(--secondary-color);
     z-index: 99;
